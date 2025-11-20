@@ -1,0 +1,43 @@
+.nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 1rem 2rem;
+    background-color: #041832;
+    color: #fff;
+    /* border: 2px solid #cc00ff; */
+    box-shadow: 0 5px 15px rgba(255, 255, 255, 0.6);
+    box-sizing: border-box; /* keeps padding inside width */
+}
+.right{
+    word-spacing: 5px;
+}
+.right h1 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+}
+
+.left button {
+    padding: 6px 3rem;
+    border-radius: 10px;
+    background-image: linear-gradient(90deg, #cc00ff, #0044ff);
+    color: #fff;
+    margin-top: 0; /* remove top margin */
+    border: none;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 15px #ffffff;
+    cursor: pointer;
+}

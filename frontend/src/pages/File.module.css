@@ -1,0 +1,72 @@
+.main {
+  position: relative;
+  background-color: #000;
+  height: 100vh;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* 🔹 Background Video Styling */
+.backgroundVideo {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.15; /* Adjust transparency */
+  z-index: 1;
+}
+
+/* 🔹 Foreground Content */
+.content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  line-height: 5.5rem;
+}
+
+.main h1 {
+  font-size: 5rem;
+  background: linear-gradient(90deg, #25f3fa, #0044ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  display: inline-block;
+}
+
+.main h3 {
+  font-size: 1.8rem;
+}
+
+.main li {
+  list-style: none;
+  font-size: 1.5rem;
+}
+
+.main a {
+  color: #00d9ff;
+}
+
+.main button {
+  padding: 6px 3rem;
+  border-radius: 10px;
+  background-image: linear-gradient(90deg, #0044ff, #cc00ff);
+  color: #fff;
+  margin-top: 1rem;
+  border: none;
+  font-size: 1.3rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 15px #ffffff;
+}
+
+button:hover {
+  transform: translateY(-4px);
+}
